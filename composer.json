@@ -1,0 +1,5 @@
+{
+    "require": {
+        "theanik/laravel-more-command": "^1.3"
+    }
+}
